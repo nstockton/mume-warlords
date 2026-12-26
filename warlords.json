@@ -1,0 +1,138 @@
+{
+  "generated": "Generated on Sat Dec 26 10:48:09 2026",
+  "generated_timestamp": 1798282089,
+  "schema_version": 1,
+  "war_status": "The armies of the West prevail over the forces of the Dark Lord.\nFighting has been limited to a few skirmishes.\nA few soldiers of the Dark Lord were boldly slain, latest kill being 11 days ago.\nA few soldiers of the West fell in battle, latest kill being 39 days ago.\n",
+  "warlords": [
+    {
+      "characters": [
+        {
+          "class": "Mountaineer",
+          "name": "Lacra",
+          "race": "Noldorin",
+          "rank": "1"
+        },
+        {
+          "class": "Battlemaster",
+          "name": "Snappy",
+          "race": "Stoor",
+          "rank": "2"
+        },
+        {
+          "class": "Scholar",
+          "name": "Raye",
+          "race": "Noldorin",
+          "rank": "3"
+        },
+        {
+          "class": "Adventurer",
+          "name": "D\u00e2gm\u00e2r",
+          "race": "Broadbeam",
+          "rank": "4"
+        },
+        {
+          "class": "Rider",
+          "name": "Domon",
+          "race": "Broadbeam",
+          "rank": "5"
+        },
+        {
+          "class": "Witch",
+          "name": "Elend\u00eb",
+          "race": "Noldorin",
+          "rank": "6"
+        },
+        {
+          "class": "Adventurer",
+          "name": "Ornithir",
+          "race": "Silvan",
+          "rank": "7"
+        },
+        {
+          "class": "Adventurer",
+          "name": "Velo",
+          "race": "Silvan",
+          "rank": "8"
+        },
+        {
+          "class": "Axemaster",
+          "name": "Fundin",
+          "race": "Firebeard",
+          "rank": "9"
+        },
+        {
+          "class": "Hunter",
+          "name": "Nou",
+          "race": "Noldorin",
+          "rank": "10"
+        }
+      ],
+      "description": "Armies of the West"
+    },
+    {
+      "characters": [
+        {
+          "class": "Pickpocket",
+          "name": "Throzghul",
+          "race": "Zaugurz",
+          "rank": "1"
+        },
+        {
+          "class": "Envoy",
+          "name": "Kakaroto",
+          "race": "Black N\u00famen\u00f3rean",
+          "rank": "2"
+        },
+        {
+          "class": "Warg-rider",
+          "name": "Mrruhk",
+          "race": "Morruhk",
+          "rank": "3"
+        },
+        {
+          "class": "Battlemistress",
+          "name": "Gorgos",
+          "race": "Morruhk",
+          "rank": "4"
+        },
+        {
+          "class": "Envoy",
+          "name": "Riekor",
+          "race": "Black N\u00famen\u00f3rean",
+          "rank": "5"
+        },
+        {
+          "class": "Wrecker",
+          "name": "Huxulu",
+          "race": "Mountain Troll",
+          "rank": "6"
+        },
+        {
+          "class": "Witch",
+          "name": "Icetee",
+          "race": "Black N\u00famen\u00f3rean",
+          "rank": "7"
+        },
+        {
+          "class": "Witch",
+          "name": "M\u00edw\u00edz\u00edw\u00ed",
+          "race": "Black N\u00famen\u00f3rean",
+          "rank": "8"
+        },
+        {
+          "class": "Witch",
+          "name": "Czarnooka",
+          "race": "Black N\u00famen\u00f3rean",
+          "rank": "9"
+        },
+        {
+          "class": "Soldier",
+          "name": "Yag\u00fbl",
+          "race": "Tarkhnarb",
+          "rank": "10"
+        }
+      ],
+      "description": "Forces of the Dark Lord"
+    }
+  ]
+}
